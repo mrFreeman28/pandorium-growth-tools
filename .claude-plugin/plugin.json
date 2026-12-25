@@ -17,5 +17,8 @@
     "restaurants",
     "contractors"
   ],
-  "icon": "./assets/icon.svg"
+  "icon": "./assets/icon.svg",
+  "privacyPolicyUrl": "https://github.com/mrFreeman28/pandorium-growth-tools/blob/stable/PRIVACY.md",
+  "supportUrl": "https://github.com/mrFreeman28/pandorium-growth-tools/issues",
+  "documentationUrl": "https://github.com/mrFreeman28/pandorium-growth-tools#readme"
 }
