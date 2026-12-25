@@ -1,0 +1,47 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "pandorium-growth-tools",
+  "version": "0.2.0",
+  "description": "Work out what unanswered leads cost, find break-even ROAS, and check that a restaurant booking path reaches the right location. For service businesses, online stores and restaurants.",
+  "author": {
+    "name": "Pandorium Agency",
+    "url": "https://pandoriumagency.com"
+  },
+  "homepage": "https://pandoriumagency.com/",
+  "repository": "https://github.com/mrFreeman28/pandorium-growth-tools",
+  "license": "MIT",
+  "keywords": [
+    "small-business",
+    "roas",
+    "leads",
+    "restaurants",
+    "contractors"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Pandorium Growth Tools",
+        "shortDescription": "Leads, ROAS and booking checks",
+        "longDescription": "Three checks for small business owners. Estimate the sales a service business loses when calls and enquiries go unanswered. Find the ROAS at which an online store stops losing money on ads. Test whether a restaurant guest reaches the right menu, booking or order page from Google Maps. You provide the numbers or test the pages yourself. The results are estimates, not accounting advice or a promise of revenue. The plugin does not connect to your ad accounts, store or phone system.",
+        "developerName": "Pandorium Agency",
+        "category": "Productivity",
+        "capabilities": [
+          "Estimate sales lost to unanswered enquiries",
+          "Calculate break-even and target ROAS",
+          "Guide a restaurant booking path test"
+        ],
+        "websiteURL": "https://pandoriumagency.com/",
+        "supportURL": "https://github.com/mrFreeman28/pandorium-growth-tools#support",
+        "privacyPolicyURL": "https://github.com/mrFreeman28/pandorium-growth-tools/blob/HEAD/PRIVACY.md",
+        "termsOfServiceURL": "https://pandoriumagency.com/terms-of-service",
+        "defaultPrompt": [
+          "We missed 12 of 60 calls last month. What did that cost us?",
+          "What ROAS do I need on a $100 order to make money?",
+          "Help me check the booking link for my two restaurants."
+        ],
+        "composerIcon": "./assets/icon.svg",
+        "logo": "./assets/icon.svg"
+      }
+    }
+  }
+}
