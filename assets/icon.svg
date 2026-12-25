@@ -1,12 +1,1 @@
-<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="orbit-grad" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#06B6D4"/>
-      <stop offset="100%" stop-color="#3B82F6"/>
-    </linearGradient>
-  </defs>
-  <rect width="512" height="512" rx="112" fill="url(#orbit-grad)"/>
-  <circle cx="256" cy="256" r="52" fill="white"/>
-  <ellipse cx="256" cy="256" rx="144" ry="144" stroke="white" stroke-width="16" fill="none" stroke-dasharray="32 24" opacity="0.55"/>
-  <circle cx="400" cy="256" r="32" fill="white"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><title>Pandorium</title><defs><radialGradient id="g" cx=".62" cy=".58" r=".62"><stop offset="0" stop-color="#12C4E8"/><stop offset="1" stop-color="#1F5CFF"/></radialGradient></defs><rect width="512" height="512" rx="112" fill="url(#g)"/><g transform="translate(60 72) scale(5.65)" stroke-linecap="round"><g fill="none" stroke="#fff" stroke-width="9"><circle cx="36.5" cy="24.5" r="17"/><path d="M19.5 24.5V57.5"/></g><circle cx="36.5" cy="24.5" r="7.6" fill="#FF5312"/></g></svg>
