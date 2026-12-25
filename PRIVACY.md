@@ -1,6 +1,6 @@
 # Privacy
 
-Pandorium Growth Tools contains written instructions and one small Python script that reads the report files you provide. The script runs where Claude or ChatGPT runs code for you. It makes no network requests and saves no files. The plugin has no server, tracking code or account connections.
+Pandorium Growth Tools contains written instructions only. Claude or ChatGPT reads the report files you provide and can write its own code to add up the figures. The plugin has no server, tracking code or account connections.
 
 Pandorium Agency does not receive the numbers, files or messages you use with this plugin. Claude or ChatGPT processes your conversation under the settings and privacy terms of that service.
 

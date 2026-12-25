@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "pandorium-growth-tools",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Find ad spend that brought no conversions in Google Ads, Meta Ads and Shopify reports. Work out what unanswered leads cost, find break-even ROAS and check a restaurant booking path.",
   "author": {
     "name": "Pandorium Agency",
